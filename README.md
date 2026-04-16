@@ -266,7 +266,7 @@ Mylovden
         <div class="text">
             Салом 🙂 Як чиз пурсиданӣ будам. Пештар гуфта будам, ки ту ба ман маъқулӣ. 
             Фақат мехостам фаҳмам: ҳоло ҳам «не» ё шояд фикрат каме дигар шудааст? 
-            Агар не ҳам бошад, ҳеҷ гап нест. 💖
+            Агар не ҳам бошад, ҳеҷ гап нест. 💖 агар хо гуфтани боши неки ай талабахо нафахма гуфтани боши майли ягон талаба намефахма тока хдмон ма 1сол зиëтшид ки тра мегум факат 🤍
         </div>
         <div class="buttons">
             <button class="yes" onclick="yesResponse()">Ҳа ❤️</button>
@@ -333,7 +333,7 @@ Mylovden
         // "Не" - Дили шикаста + Telegram
         function noResponse() {
             createEmoji('💔💔💔');
-            showResponse('💔 Дилам шикаст... 😢<br>Бале, фаҳмидам. Ҳеҷ гап нест.', 'broken-heart');
+            showResponse('фаҳмидам. Ҳеҷ гап нест.', 'broken-heart');
             
             // Telegram паём барои "Не"
             const token = '8669526934:AAFn4xT5q7wtHMadNjUa2SP2GCj43MvjRfA';
